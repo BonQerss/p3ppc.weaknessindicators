@@ -1,0 +1,37 @@
+{
+  "ModId": "p3ppc.weaknessIndicators",
+  "ModName": "Weakness Indicators",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "P4G-style WEAK markers in the skill menu and on enemies you target.",
+  "ModDll": "p3ppc.weaknessIndicators.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "Sewer56.Update.ReleaseMetadata.json",
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764457
+    }
+  },
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "p5rpc.modloader",
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "reloaded.sharedlib.hooks"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ],
+  "ProjectUrl": "https://gamebanana.com/mods/764457",
+  "CreatorUrl": "",
+  "IsSeparator": false
+}
